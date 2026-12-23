@@ -2,7 +2,7 @@
   "name": "aftergraph-atlas",
   "version": "0.1.0",
   "private": true,
-  "description": "Aftergraph Atlas — read-only evidence-aware development observatory (scoped build, outputs immutable assets to ../site/atlas).",
+  "description": "Aftergraph Atlas \u2014 read-only evidence-aware development observatory (scoped build, outputs immutable assets to ../site/atlas).",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -34,7 +34,7 @@
     "postcss": "^8.5.28",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
-    "vite": "6.4.3",
+    "vite": "6.4.6",
     "vitest": "4.1.11"
   },
   "overrides": {
